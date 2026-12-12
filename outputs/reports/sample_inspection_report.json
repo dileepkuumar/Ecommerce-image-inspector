@@ -1,0 +1,183 @@
+{
+  "report_type": "E-Commerce Image Quality Inspection",
+  "generated_at": "2026-11-11T20:28:52",
+  "file": {
+    "name": "background_issue__syn_0036__background.jpg",
+    "format": "JPEG",
+    "width": 560,
+    "height": 640
+  },
+  "summary": {
+    "status": "FAIL",
+    "overall_score": 77.5,
+    "pass_mark": 70.0,
+    "rule_based_label": "Background Issue",
+    "ml_label": "Background Issue"
+  },
+  "metric_scores": {
+    "sharpness": 100.0,
+    "brightness": 73.9,
+    "contrast": 100.0,
+    "noise": 100.0,
+    "resolution": 56.0,
+    "background": 100.0,
+    "positioning": 15.0
+  },
+  "defects": [
+    {
+      "code": "cluttered_background",
+      "category": "background",
+      "severity": "major",
+      "message": "3 separate regions spread over the whole frame (extra objects in the background).",
+      "value": 3.0,
+      "threshold": 3,
+      "recommendation": "Remove props and clutter; keep only the product in frame."
+    },
+    {
+      "code": "product_too_large",
+      "category": "positioning",
+      "severity": "major",
+      "message": "Product box covers 92% of the frame.",
+      "value": 0.9196428571428571,
+      "threshold": 0.85,
+      "recommendation": "Zoom out slightly so the whole product fits with a small margin."
+    },
+    {
+      "code": "cropped",
+      "category": "positioning",
+      "severity": "major",
+      "message": "Product touches 3 image border(s); it may be cut off.",
+      "value": 3.0,
+      "threshold": 0,
+      "recommendation": "Leave a margin on every side; part of the product is cut off by the frame edge."
+    }
+  ],
+  "reasons_for_rejection": [
+    "3 separate regions spread over the whole frame (extra objects in the background).",
+    "Product box covers 92% of the frame.",
+    "Product touches 3 image border(s); it may be cut off."
+  ],
+  "recommendations": [
+    "Remove props and clutter; keep only the product in frame.",
+    "Zoom out slightly so the whole product fits with a small margin.",
+    "Leave a margin on every side; part of the product is cut off by the frame edge."
+  ],
+  "ml_prediction": {
+    "model": "Random Forest",
+    "label": "Background Issue",
+    "probabilities": {
+      "Background Issue": 0.94,
+      "Poor Positioning": 0.035,
+      "Good Quality": 0.025,
+      "Excessive Noise": 0.0,
+      "Low Resolution": 0.0,
+      "Poor Lighting": 0.0,
+      "Poor Sharpness": 0.0
+    }
+  },
+  "segmentation": {
+    "method": "border",
+    "success": true,
+    "message": "Segmentation completed.",
+    "bbox_xywh": [
+      45,
+      0,
+      515,
+      640
+    ],
+    "n_regions": 3
+  },
+  "measurements": {
+    "width": 560.0,
+    "height": 640.0,
+    "min_side": 560.0,
+    "megapixels": 0.3584,
+    "aspect_ratio": 1.14286,
+    "sharpness_tile": 11316.56638,
+    "sharpness_normalized": 1.66814,
+    "sharpness_laplacian_global": 3743.50714,
+    "sharpness_tenengrad": 4875.14135,
+    "edge_density": 0.00875,
+    "brightness_mean": 160.80983,
+    "contrast_std": 82.35863,
+    "dynamic_range": 194.0,
+    "fg_brightness_mean": 66.52397,
+    "fg_contrast_std": 20.59952,
+    "fg_dark_clip_fraction": 0.0,
+    "fg_bright_clip_fraction": 0.0,
+    "noise_sigma": 0.10588,
+    "noise_sigma_wavelet": 0.0,
+    "impulse_noise_ratio": 0.0,
+    "bg_white_ratio": 0.99558,
+    "bg_neutral_ratio": 0.99558,
+    "bg_mean_brightness": 230.9519,
+    "bg_saturation_mean": 0.90197,
+    "bg_std": 7.85135,
+    "bg_edge_density": 0.0003,
+    "bg_border_std": 52.29341,
+    "fg_saturation_mean": 186.08705,
+    "fill_ratio": 0.91964,
+    "fg_ratio": 0.4248,
+    "center_offset": 0.04018,
+    "min_margin": 0.0,
+    "sides_touching": 3.0,
+    "n_components": 3.0,
+    "secondary_area_ratio": 0.07574,
+    "seg_success": 1.0
+  },
+  "timings_ms": {
+    "preprocess": 0.1,
+    "segmentation": 19.1,
+    "quality_metrics": 27.4,
+    "background_positioning": 7.4,
+    "total": 54.1
+  },
+  "enhancement_steps": [
+    "No enhancement needed by the measured metrics."
+  ],
+  "configuration": {
+    "min_width": 500,
+    "min_height": 500,
+    "good_side": 1000,
+    "hard_min_side": 32,
+    "max_aspect_ratio": 3.0,
+    "analysis_max_side": 640,
+    "min_sharpness_norm": 0.25,
+    "good_sharpness_norm": 1.2,
+    "underexposed_global_mean": 150.0,
+    "underexposed_fg_mean": 45.0,
+    "max_fg_brightness": 220.0,
+    "max_bright_clip_fraction": 0.3,
+    "max_dark_clip_fraction": 0.4,
+    "min_contrast_std": 18.0,
+    "min_dynamic_range": 80.0,
+    "max_noise_sigma": 2.5,
+    "bad_noise_sigma": 12.0,
+    "max_impulse_ratio": 0.002,
+    "bg_white_value_min": 215,
+    "bg_white_sat_max": 35,
+    "min_bg_white_ratio": 0.8,
+    "max_bg_edge_density": 0.02,
+    "max_bg_std": 32.0,
+    "neutral_bg_max_saturation": 40.0,
+    "clutter_min_components": 3,
+    "min_fill_ratio": 0.06,
+    "max_fill_ratio": 0.85,
+    "max_center_offset": 0.15,
+    "min_margin_ratio": 0.012,
+    "max_secondary_area_ratio": 1.0,
+    "seg_min_delta_e": 12.0,
+    "seg_min_component_ratio": 0.004,
+    "pass_score": 70.0,
+    "weights": {
+      "sharpness": 0.2,
+      "brightness": 0.12,
+      "contrast": 0.08,
+      "noise": 0.15,
+      "resolution": 0.15,
+      "background": 0.15,
+      "positioning": 0.15
+    }
+  },
+  "disclaimer": "Configurable project-specific score using demonstration thresholds. It is not a validated marketplace score and does not certify compliance with any real marketplace policy."
+}

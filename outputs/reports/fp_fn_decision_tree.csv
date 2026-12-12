@@ -1,0 +1,8 @@
+class,TP,FP,FN
+Good Quality,25,1,2
+Poor Sharpness,27,2,0
+Low Resolution,27,0,0
+Poor Lighting,26,2,1
+Excessive Noise,27,0,0
+Background Issue,23,0,4
+Poor Positioning,25,4,2

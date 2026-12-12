@@ -1,0 +1,608 @@
+{
+  "test_images": 189,
+  "test_base_products": 27,
+  "feature_extraction_ms_per_image": 49.31603635448665,
+  "approaches": {
+    "Rule-based baseline": {
+      "accuracy": 0.8783068783068783,
+      "precision_macro": 0.8875577618434759,
+      "recall_macro": 0.8783068783068783,
+      "f1_macro": 0.8753716540273143,
+      "confusion_matrix": [
+        [
+          26,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          27,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          22,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          26,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          22,
+          1
+        ],
+        [
+          0,
+          9,
+          0,
+          1,
+          0,
+          1,
+          16
+        ]
+      ],
+      "n": 189,
+      "per_class": [
+        {
+          "class": "Good Quality",
+          "precision": 0.9285714285714286,
+          "recall": 0.9629629629629629,
+          "f1": 0.9454545454545454,
+          "support": 27
+        },
+        {
+          "class": "Poor Sharpness",
+          "precision": 0.7297297297297297,
+          "recall": 1.0,
+          "f1": 0.84375,
+          "support": 27
+        },
+        {
+          "class": "Low Resolution",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 27
+        },
+        {
+          "class": "Poor Lighting",
+          "precision": 0.7857142857142857,
+          "recall": 0.8148148148148148,
+          "f1": 0.8,
+          "support": 27
+        },
+        {
+          "class": "Excessive Noise",
+          "precision": 1.0,
+          "recall": 0.9629629629629629,
+          "f1": 0.9811320754716981,
+          "support": 27
+        },
+        {
+          "class": "Background Issue",
+          "precision": 0.88,
+          "recall": 0.8148148148148148,
+          "f1": 0.8461538461538461,
+          "support": 27
+        },
+        {
+          "class": "Poor Positioning",
+          "precision": 0.8888888888888888,
+          "recall": 0.5925925925925926,
+          "f1": 0.7111111111111111,
+          "support": 27
+        }
+      ],
+      "classifier_ms_per_image": 0.02491767195856988,
+      "total_ms_per_image": 49.34095402644522,
+      "pred_column": "pred_rulebased"
+    },
+    "Decision Tree": {
+      "accuracy": 0.9523809523809523,
+      "precision_macro": 0.954744762626536,
+      "recall_macro": 0.9523809523809524,
+      "f1_macro": 0.9522848041446423,
+      "confusion_matrix": [
+        [
+          25,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          27,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          27,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          26,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          27,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          23,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          25
+        ]
+      ],
+      "n": 189,
+      "per_class": [
+        {
+          "class": "Good Quality",
+          "precision": 0.9615384615384616,
+          "recall": 0.9259259259259259,
+          "f1": 0.9433962264150944,
+          "support": 27
+        },
+        {
+          "class": "Poor Sharpness",
+          "precision": 0.9310344827586207,
+          "recall": 1.0,
+          "f1": 0.9642857142857143,
+          "support": 27
+        },
+        {
+          "class": "Low Resolution",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 27
+        },
+        {
+          "class": "Poor Lighting",
+          "precision": 0.9285714285714286,
+          "recall": 0.9629629629629629,
+          "f1": 0.9454545454545454,
+          "support": 27
+        },
+        {
+          "class": "Excessive Noise",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 27
+        },
+        {
+          "class": "Background Issue",
+          "precision": 1.0,
+          "recall": 0.8518518518518519,
+          "f1": 0.92,
+          "support": 27
+        },
+        {
+          "class": "Poor Positioning",
+          "precision": 0.8620689655172413,
+          "recall": 0.9259259259259259,
+          "f1": 0.8928571428571429,
+          "support": 27
+        }
+      ],
+      "classifier_ms_per_image": 0.012972592591563987,
+      "total_ms_per_image": 49.329008947078215,
+      "pred_column": "pred_decision"
+    },
+    "Random Forest": {
+      "accuracy": 0.9841269841269841,
+      "precision_macro": 0.9843159486016628,
+      "recall_macro": 0.9841269841269841,
+      "f1_macro": 0.9841251690308294,
+      "confusion_matrix": [
+        [
+          26,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          27,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          26,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          27,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          26
+        ]
+      ],
+      "n": 189,
+      "per_class": [
+        {
+          "class": "Good Quality",
+          "precision": 0.9629629629629629,
+          "recall": 0.9629629629629629,
+          "f1": 0.9629629629629629,
+          "support": 27
+        },
+        {
+          "class": "Poor Sharpness",
+          "precision": 0.9642857142857143,
+          "recall": 1.0,
+          "f1": 0.9818181818181818,
+          "support": 27
+        },
+        {
+          "class": "Low Resolution",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 27
+        },
+        {
+          "class": "Poor Lighting",
+          "precision": 0.9629629629629629,
+          "recall": 0.9629629629629629,
+          "f1": 0.9629629629629629,
+          "support": 27
+        },
+        {
+          "class": "Excessive Noise",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 27
+        },
+        {
+          "class": "Background Issue",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 27
+        },
+        {
+          "class": "Poor Positioning",
+          "precision": 1.0,
+          "recall": 0.9629629629629629,
+          "f1": 0.9811320754716981,
+          "support": 27
+        }
+      ],
+      "classifier_ms_per_image": 0.19351751851751015,
+      "total_ms_per_image": 49.50955387300416,
+      "pred_column": "pred_random"
+    }
+  },
+  "dataset_note": "SYNTHETIC test data; NOT real-world performance.",
+  "where_rf_beats_rule": {
+    "Background Issue": 5,
+    "Excessive Noise": 1,
+    "Poor Lighting": 4,
+    "Poor Positioning": 10
+  },
+  "where_rule_beats_rf": {},
+  "sample_comparisons": [
+    {
+      "image_id": "syn_0110__background",
+      "filepath": "synthetic/images/syn_0110__background.jpg",
+      "label": "Background Issue",
+      "pred_rulebased": "Poor Lighting",
+      "pred_random": "Background Issue"
+    },
+    {
+      "image_id": "syn_0049__noise",
+      "filepath": "synthetic/images/syn_0049__noise.jpg",
+      "label": "Excessive Noise",
+      "pred_rulebased": "Excessive Noise",
+      "pred_random": "Excessive Noise"
+    },
+    {
+      "image_id": "syn_0041__mild_variation",
+      "filepath": "synthetic/images/syn_0041__mild_variation.jpg",
+      "label": "Good Quality",
+      "pred_rulebased": "Good Quality",
+      "pred_random": "Good Quality"
+    },
+    {
+      "image_id": "syn_0113__downscale",
+      "filepath": "synthetic/images/syn_0113__downscale.jpg",
+      "label": "Low Resolution",
+      "pred_rulebased": "Low Resolution",
+      "pred_random": "Low Resolution"
+    },
+    {
+      "image_id": "syn_0006__lighting",
+      "filepath": "synthetic/images/syn_0006__lighting.jpg",
+      "label": "Poor Lighting",
+      "pred_rulebased": "Poor Lighting",
+      "pred_random": "Poor Lighting"
+    },
+    {
+      "image_id": "syn_0077__positioning",
+      "filepath": "synthetic/images/syn_0077__positioning.jpg",
+      "label": "Poor Positioning",
+      "pred_rulebased": "Poor Positioning",
+      "pred_random": "Poor Positioning"
+    },
+    {
+      "image_id": "syn_0016__blur",
+      "filepath": "synthetic/images/syn_0016__blur.jpg",
+      "label": "Poor Sharpness",
+      "pred_rulebased": "Poor Sharpness",
+      "pred_random": "Poor Sharpness"
+    }
+  ],
+  "failure_cases": [
+    {
+      "image_id": "syn_0016__lighting",
+      "filepath": "synthetic/images/syn_0016__lighting.jpg",
+      "model": "Random Forest",
+      "true": "Poor Lighting",
+      "predicted": "Good Quality",
+      "explanation": "Degradation: overexposed. Likely cause: Mild overexposure washed out the product without clipping it to pure white. Measured: Only 68% of the background is white/neutral (required 80%)."
+    },
+    {
+      "image_id": "syn_0030__mild_variation",
+      "filepath": "synthetic/images/syn_0030__mild_variation.jpg",
+      "model": "Random Forest",
+      "true": "Good Quality",
+      "predicted": "Poor Lighting",
+      "explanation": "Degradation: mild_variation. Likely cause: A very light product on white has little contrast even when correctly exposed. Measured: Low contrast (std 14.5, dynamic range 58)."
+    },
+    {
+      "image_id": "syn_0030__positioning",
+      "filepath": "synthetic/images/syn_0030__positioning.jpg",
+      "model": "Random Forest",
+      "true": "Poor Positioning",
+      "predicted": "Poor Sharpness",
+      "explanation": "Degradation: too_large. Likely cause: Digital zoom also interpolates (blurs) the image, so two defects are present. Measured: Normalised sharpness 0.121 is below 0.25 (image looks blurred); Low contrast (std 15.7, dynamic range 41)."
+    },
+    {
+      "image_id": "syn_0006__positioning",
+      "filepath": "synthetic/images/syn_0006__positioning.jpg",
+      "model": "Rule-based baseline",
+      "true": "Poor Positioning",
+      "predicted": "Poor Sharpness",
+      "explanation": "Degradation: too_large. Likely cause: Digital zoom also interpolates (blurs) the image, so two defects are present. Measured: Normalised sharpness 0.243 is below 0.25 (image looks blurred); Product touches 2 image border(s); it may be cut off."
+    },
+    {
+      "image_id": "syn_0022__background",
+      "filepath": "synthetic/images/syn_0022__background.jpg",
+      "model": "Rule-based baseline",
+      "true": "Background Issue",
+      "predicted": "Poor Lighting",
+      "explanation": "Degradation: grey. Likely cause: A uniform grey or dull backdrop is indistinguishable from an underexposed white one. Measured: Low contrast (std 11.6, dynamic range 37); Only 0% of the background is white/neutral (required 80%)."
+    },
+    {
+      "image_id": "syn_0030__lighting",
+      "filepath": "synthetic/images/syn_0030__lighting.jpg",
+      "model": "Rule-based baseline",
+      "true": "Poor Lighting",
+      "predicted": "Poor Sharpness",
+      "explanation": "Degradation: overexposed. Likely cause: Severe overexposure clipped the product detail to white, so no edges are left to measure. Measured: Normalised sharpness 0.000 is below 0.25 (image looks blurred); Product is overexposed (mean 255, 100% clipped white)."
+    },
+    {
+      "image_id": "syn_0034__lighting",
+      "filepath": "synthetic/images/syn_0034__lighting.jpg",
+      "model": "Rule-based baseline",
+      "true": "Poor Lighting",
+      "predicted": "Good Quality",
+      "explanation": "Degradation: overexposed. Likely cause: Mild overexposure washed out the product without clipping it to pure white. Measured: no rule fired."
+    },
+    {
+      "image_id": "syn_0041__noise",
+      "filepath": "synthetic/images/syn_0041__noise.jpg",
+      "model": "Rule-based baseline",
+      "true": "Excessive Noise",
+      "predicted": "Background Issue",
+      "explanation": "Degradation: salt_pepper. Likely cause: Impulse noise created Canny edges in the background, which reads as a busy backdrop. Measured: Background edge density 0.066 suggests clutter or extra objects."
+    }
+  ],
+  "segmentation": {
+    "overall": {
+      "border": {
+        "iou": 0.8883,
+        "dice": 0.9243,
+        "time_ms": 18.3178
+      },
+      "grabcut": {
+        "iou": 0.8872,
+        "dice": 0.9244,
+        "time_ms": 104.4713
+      },
+      "otsu": {
+        "iou": 0.8669,
+        "dice": 0.9066,
+        "time_ms": 5.2265
+      }
+    },
+    "iou_by_label": {
+      "Background Issue": {
+        "border": 0.7741,
+        "grabcut": 0.7716,
+        "otsu": 0.5205
+      },
+      "Excessive Noise": {
+        "border": 0.9338,
+        "grabcut": 0.9319,
+        "otsu": 0.9434
+      },
+      "Good Quality": {
+        "border": 0.9335,
+        "grabcut": 0.9297,
+        "otsu": 0.9451
+      },
+      "Low Resolution": {
+        "border": 0.9375,
+        "grabcut": 0.9386,
+        "otsu": 0.9473
+      },
+      "Poor Lighting": {
+        "border": 0.8121,
+        "grabcut": 0.8164,
+        "otsu": 0.8374
+      },
+      "Poor Positioning": {
+        "border": 0.8949,
+        "grabcut": 0.8956,
+        "otsu": 0.9346
+      },
+      "Poor Sharpness": {
+        "border": 0.9323,
+        "grabcut": 0.9264,
+        "otsu": 0.9398
+      }
+    }
+  },
+  "enhancement": {
+    "Excessive Noise": {
+      "psnr_before": 22.0483,
+      "psnr_after": 29.7115,
+      "ssim_before": 0.3735,
+      "ssim_after": 0.8976
+    },
+    "Poor Lighting": {
+      "psnr_before": 10.0822,
+      "psnr_after": 12.0047,
+      "ssim_before": 0.7739,
+      "ssim_after": 0.8834
+    },
+    "Poor Sharpness": {
+      "psnr_before": 29.7924,
+      "psnr_after": 29.3495,
+      "ssim_before": 0.9556,
+      "ssim_after": 0.9544
+    }
+  },
+  "real_world": {
+    "n": 300,
+    "source": "clothing-dataset-small (CC0), weak label 'non-compliant background'",
+    "fail_rate": 1.0,
+    "background_defect_rate": 0.9933333333333333,
+    "mean_score": 65.1438302129415,
+    "rule_label_counts": {
+      "Low Resolution": 300
+    },
+    "rule_label_ignoring_resolution_counts": {
+      "Background Issue": 247,
+      "Excessive Noise": 29,
+      "Poor Lighting": 21,
+      "Poor Sharpness": 1,
+      "Good Quality": 1,
+      "Poor Positioning": 1
+    },
+    "rf_label_counts": {
+      "Low Resolution": 300
+    },
+    "rf_predicted_good_rate": 0.0
+  }
+}
